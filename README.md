@@ -90,4 +90,4 @@ This project provides an interactive way to understand how common sorting and pa
 Abu Abd Ar-Rahman, ʿAbdullāh 
 
 ## Contact
-ammanshaikhabdullah@googlemail.com 
+AmmanShaikh@tutamail.com
